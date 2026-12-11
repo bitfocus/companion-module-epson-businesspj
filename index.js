@@ -33,10 +33,11 @@ class epsonBusinessPJInstance extends InstanceBase {
 			clearInterval(self.INTERVAL);
 			self.INTERVAL = null;
 		}
+		self.client = null;
 	}
 
 	async init(config) {
-		this.configUpdated(config)
+		await this.configUpdated(config)
 	}
 
 	async configUpdated(config) {
@@ -46,10 +47,6 @@ class epsonBusinessPJInstance extends InstanceBase {
 			this.log('info', 'Verbose mode enabled. Log entries will contain detailed information.');
 		}
 	
-		this.updateStatus(InstanceStatus.Connecting);
-
-		this.initConnection();
-	
 		this.initActions();
 		this.initFeedbacks();
 		this.initVariables();
@@ -57,6 +54,9 @@ class epsonBusinessPJInstance extends InstanceBase {
 	
 		this.checkFeedbacks();
 		this.checkVariables();
+
+		// Connect last, so actions/variables exist before the first response arrives
+		this.initConnection();
 	}
 }
 

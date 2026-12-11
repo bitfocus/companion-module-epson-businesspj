@@ -19,11 +19,34 @@ module.exports = {
 				regex: Regex.IP,
 			},
 			{
-                type: 'checkbox',
-                label: 'HTTPS Connection',
-                id: 'https',
-                default: false
-            },
+				type: 'checkbox',
+				label: 'HTTPS Connection',
+				id: 'https',
+				width: 6,
+				default: false,
+			},
+			{
+				type: 'static-text',
+				id: 'authInfo',
+				width: 12,
+				label: 'Web Control Login',
+				value:
+					'Login of the projector web control. The user name is usually EPSONWEB, the password is the Web Control password set on the projector.',
+			},
+			{
+				type: 'textinput',
+				id: 'user',
+				label: 'User Name',
+				width: 6,
+				default: 'EPSONWEB',
+			},
+			{
+				type: 'textinput',
+				id: 'password',
+				label: 'Password',
+				width: 6,
+				default: '',
+			},
 			{
 				type: 'checkbox',
 				id: 'polling',
