@@ -5,7 +5,9 @@ This module will allow you to control Epson's Business/Pro Projector line, speci
 
 ### Configuration
 * Enter the IP address of the device in the instance configuration settings.
-* Check if your projector has HTTPS enabled.
+* Check if your projector has HTTPS enabled (self-signed certificates are accepted).
+* Enter the Web Control login: the user name is usually `EPSONWEB`, the password is the Web Control password set on the projector. Digest and Basic authentication are supported.
+* If the connection shows an error, the status text tells you why (login rejected, redirect, timeout, …). Enable verbose logging for more detail.
 * Enable and set Update Interval for using Feedback.
 
 ### Available commands
