@@ -1,19 +1,19 @@
 {
-  "name": "epson-businesspj",
-  "version": "2.1.0",
-  "main": "index.js",
-  "scripts": {
-    "test": "node test/run.js"
-  },
-  "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/bitfocus/companion-module-epson-businesspj.git"
-  },
-  "dependencies": {
-    "@companion-module/base": "~1.4.1"
-  },
-  "devDependencies": {
-    "@companion-module/tools": "^2.8.0"
-  }
+	"name": "epson-businesspj",
+	"version": "2.1.1",
+	"main": "index.js",
+	"scripts": {
+		"test": "node test/run.js"
+	},
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/bitfocus/companion-module-epson-businesspj.git"
+	},
+	"dependencies": {
+		"@companion-module/base": "~1.15.0"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^2.9.0"
+	}
 }
